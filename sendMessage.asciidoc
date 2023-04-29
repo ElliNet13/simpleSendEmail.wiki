@@ -1,1 +1,1 @@
-Usage: 'simpleSendEmail.sendMessage(email, password, to, subject, message)'
+Usage: simpleSendEmail.sendMessage(email, password, to, subject, message)
