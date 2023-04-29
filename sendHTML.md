@@ -1,1 +1,1 @@
-Usage: 'simpleSendEmail.sendHTML(email, password, to, subject, HTML)'
+Usage: simpleSendEmail.sendHTML(email, password, to, subject, HTML)
