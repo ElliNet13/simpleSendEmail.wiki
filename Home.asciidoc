@@ -1,2 +1,2 @@
-Welcome to the simpleSendEmail wiki!
+# Welcome to the simpleSendEmail wiki!`<br>`
 Here you can find how to use simpleSendEmail!
