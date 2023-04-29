@@ -1,0 +1,1 @@
+Usage: 'sendMessage(email, password, to, subject, message)'
